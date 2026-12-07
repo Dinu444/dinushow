@@ -1,0 +1,8 @@
+{
+  "name": "DINU — SoHo Showroom & Flagship",
+  "description": "Architectural minimalist fashion house and 128 Mercer Street SoHo flagship showroom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
